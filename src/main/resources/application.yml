@@ -1,0 +1,16 @@
+spring:
+  application:
+      name: QuoraApp
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+      database: quora_db
+      auto-index-creation: true
+
+  elasticsearch:
+    client:
+      reactive:
+        endpoints: localhost:9200
+        username: elastic
+        password: elastic@1
